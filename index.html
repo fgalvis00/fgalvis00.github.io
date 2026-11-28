@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Fernando Galvis works on IT systems and workflow automation in Miami. Explore his hardware projects, local AI experiments and plans for a touchscreen wall frame."
+    />
+    <meta name="theme-color" content="#123b37" />
+    <title>Fernando Galvis — IT systems &amp; automation</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="frame.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="signature" href="#main"
+          ><span class="monogram">FG</span> Fernando Galvis</a
+        >
+        <div>
+          <a href="#projects">Projects</a><a href="#about">About</a
+          ><a href="resume.pdf" class="nav-resume">Résumé <small>PDF</small></a>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="intro">
+            <p class="kicker">Miami, FL <span>/</span> IT &amp; automation</p>
+            <h1>Hardware is where<br />I <em>started.</em></h1>
+            <p>
+              I’m Fernando. I’ve soldered LEDs on installation sites and built
+              rules that route support tickets. These days I’m interested in
+              what happens when you can tell a system what you need in plain
+              English.
+            </p>
+            <a class="button" href="#projects">Explore my projects</a>
+          </div>
+          <figure class="frame-figure">
+            <div class="frame-scene">
+              <div class="frame">
+                <div class="screen">
+                  <div class="lcd-top">
+                    <span>WALL FRAME</span><span>LOCAL DEMO</span>
+                  </div>
+                  <h2 id="frame-title">Household tasks</h2>
+                  <div id="panel-tasks" class="panel">
+                    <label><input type="checkbox" /> Water the plants</label
+                    ><label><input type="checkbox" /> Charge the remote</label>
+                  </div>
+                  <div id="panel-music" class="panel" hidden>
+                    <span class="track">Workbench mix</span
+                    ><button id="play" type="button" aria-pressed="false">
+                      Simulate playback
+                    </button>
+                  </div>
+                  <div id="panel-server" class="panel" hidden>
+                    <span class="track">Home server</span
+                    ><span class="sample">Sample status · Online</span>
+                  </div>
+                  <div
+                    class="controls"
+                    role="group"
+                    aria-label="Wall frame preview"
+                  >
+                    <button type="button" data-view="tasks" aria-pressed="true">
+                      Tasks</button
+                    ><button
+                      type="button"
+                      data-view="music"
+                      aria-pressed="false"
+                    >
+                      Music</button
+                    ><button
+                      type="button"
+                      data-view="server"
+                      aria-pressed="false"
+                    >
+                      Server
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <span>Design study</span> Try the controls on my wall-frame
+              concept.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="projects" class="wrap projects">
+        <div class="section-title">
+          <p class="kicker">Selected projects</p>
+          <h2>On my workbench</h2>
+        </div>
+        <article class="entry kindle">
+          <div class="entry-meta">E-ink display<br />Household automation</div>
+          <div>
+            <h3>A second life for a 2014 Kindle</h3>
+            <p>
+              I wanted a shared chore list you could see without opening an app.
+              The Kindle’s old browser struggled to load Donetick, but it could
+              display an image. So I put the work on the Linux server. It
+              renders a grayscale board, and the Kindle fetches a fresh copy
+              every five minutes.
+            </p>
+            <figure class="eink">
+              <img
+                src="kindle-board.png"
+                width="600"
+                height="193"
+                loading="lazy"
+                alt="Grayscale household task row showing the Everyone lane and one shared task"
+              />
+              <figcaption>
+                A cropped row from the actual 600 × 800 display.
+              </figcaption>
+            </figure>
+            <details>
+              <summary>Why the next version has a touchscreen</summary>
+              <p>
+                Today we edit tasks and mark them complete on a phone or tablet.
+                I want to be able to walk past the board and check something off
+                right there. That’s the reason for the Raspberry Pi frame.
+              </p>
+            </details>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-meta">Fire OS<br />Device testing</div>
+          <div>
+            <h3>A better Home button</h3>
+            <p>
+              I wanted my Fire TV remote to open the home screen I’d picked. The
+              test was simple enough to do from the couch. Open an app, press
+              Home, and see where you land.
+            </p>
+            <details>
+              <summary>What I tested</summary>
+              <p>
+                I adapted a launcher for two Fire TV devices. I checked the APK
+                checksum and used Android Debug Bridge to send Home-key events
+                from apps and Settings. I verified the launcher returned to the
+                foreground and documented a recovery path. For the glass look,
+                we layered translucent panels over a static gradient.
+              </p>
+            </details>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-meta">Linux &amp; Docker<br />Local AI</div>
+          <div>
+            <h3>Giving my GPU another job</h3>
+            <p>
+              I wanted to know whether a coding assistant running on my own
+              hardware could fix a real problem. I ran Ollama on my Linux server
+              with an AMD GPU and gave Aider an isolated repository to work in.
+            </p>
+            <details>
+              <summary>How I checked the result</summary>
+              <p>
+                The assistant fixed the bug and added an edge-case test. I
+                checked the result by running the suite. All four tests passed.
+                That’s how I like to use AI when I’m learning a tool: give it a
+                small job with an outcome I can check myself.
+              </p>
+            </details>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-meta">Web deployment<br />In progress</div>
+          <div>
+            <h3>A café site for event days</h3>
+            <p>
+              For Never Too Late Café, I worked with the shop’s menu, tested the
+              mobile layout and staged the site on a Linux server with Docker
+              and Nginx. The problem I want to solve next happens at the event
+              itself.
+            </p>
+            <details>
+              <summary>What I want to add</summary>
+              <p>
+                Someone scans a QR code, picks an item and comes back for
+                pickup. The café should be able to see the queue and pause new
+                orders when it gets busy. I’m exploring Square for payments.
+              </p>
+            </details>
+          </div>
+        </article>
+      </section>
+      <section class="drawing">
+        <div class="wrap">
+          <p class="kicker">Build plans</p>
+          <h2>On the drawing board</h2>
+          <div class="plans">
+            <article>
+              <h3>A wall frame I can use walking past</h3>
+              <p>
+                I’m planning a fork of Donetick for a Raspberry Pi 5 and a wired
+                touchscreen. I want to check off a chore, control Spotify or
+                check my home server without getting out my phone.
+              </p>
+              <p>
+                I’m working out the screen mount and where the cables will go.
+                The idea is to keep the Pi focused on the display and let the
+                server do the heavier work. I plan to use a project board to
+                keep track of remote Claude sessions as I build it.
+              </p>
+            </article>
+            <article>
+              <h3>A desk arm that taps me back in</h3>
+              <p>
+                Sometimes an AI session needs an answer and I don’t notice
+                because I’m working in another window. I want a small servo arm
+                to point that out, but only when I’m actually at my desk.
+              </p>
+              <p>
+                My first test would be whether a camera can tell the desk is
+                occupied. Then I’d connect that signal to a waiting session. I’m
+                still weighing a Pico with a separate camera setup against a Pi
+                Zero with a camera module.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="wrap about">
+        <p class="kicker">About Fernando</p>
+        <div>
+          <h2>How I work</h2>
+          <p>
+            I learned troubleshooting with things I could put my hands on. At
+            Huahai LED, the fault could be in the board, the cable, the firmware
+            or the network. You had to narrow it down before you could fix the
+            screen.
+          </p>
+          <p>
+            I bring that habit to software. At Arena I set up routing and
+            follow-up rules in Intercom. At Gopuff I worked on a conditional
+            intake form and on how to test a voice agent. I like figuring out
+            where information needs to go and what should happen when it gets
+            there.
+          </p>
+          <p>
+            Outside work, I use AI to help write software while I work through
+            the hardware, the behavior I want and how to test it. I’m looking
+            for internal IT and automation work where I can keep building those
+            skills.
+          </p>
+          <div class="contact">
+            <a class="button" href="mailto:fgalvisy@gmail.com">Email me</a
+            ><a href="resume.pdf">Read my résumé</a
+            ><a href="https://github.com/fgalvis00">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>Fernando Galvis</span><a href="#main">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
